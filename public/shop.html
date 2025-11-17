@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Магазин гаджетів</title>
+    <style>
+        .product { border: 1px solid #ddd; padding: 10px; margin: 10px; width: 200px; }
+        .price { font-weight: bold; color: #333; }
+        button { background-color: red; color: white; border: none; padding: 5px 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Наші товари</h1>
+    <div id="product-list">
+        <div class="product" data-id="1">
+            <h3>iPhone 15</h3>
+            <p class="price">$999</p>
+            <button onclick="addToCart('iPhone 15')">Купити</button>
+        </div>
+        <div class="product" data-id="2">
+            <h3>Pixel 8</h3>
+            <p class="price">$799</p>
+            <button onclick="addToCart('Pixel 8')">Купити</button>
+        </div>
+    </div>
+    <div id="cart-message" style="margin-top: 20px; color: blue;"></div>
+
+    <script>
+        function addToCart(item) {
+            document.getElementById('cart-message').innerText = item + ' додано у кошик!';
+        }
+    </script>
+</body>
+</html>
